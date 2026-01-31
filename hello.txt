@@ -1,1 +1,2 @@
 Hello, this is Dau's first project.
+I am learning how to use Git on my Mac.
